@@ -1,0 +1,53 @@
+<%- include('../partials/header') %>
+
+<hr>
+
+<h2 style="margin-left: 7rem;">All Listings</h2>
+
+<section class="listings">
+
+    <% for (let i = 0; i < data.length; i++) { %>
+
+        <div class="listing-card">
+
+            <img 
+                src="<%= data[i].image[0].url %>" 
+                alt="Listing Image"
+                style="width: 25rem; height: 70%;border-radius: 10px 10px 0 0; object-fit: cover;"
+            >
+
+            <div class="listing-info">
+                <h5 style="font-size: 1.5rem;color: #222;margin-bottom: 0.8rem;"><%= data[i].title %></h5>
+                <p class="location" style="font-size: 0.7rem;color: #555;margin-bottom: 0.5rem;">
+                <%= data[i].location %>, <%= data[i].country %>
+            </p>
+                <p class="price">
+                ₹<%= data[i].price %>
+                <span>/ night</span>
+            </p>
+               
+            </div>
+
+        </div>
+
+    <% } %>
+
+</section>
+<script>
+    const listingscard = document.querySelectorAll('.listing-card');
+    
+
+    listingscard.forEach(card=>{
+        
+        card.addEventListener('click',async ()=>{
+            console.log(card);
+            const listingtitle=card.querySelector('.listing-info h5').textContent;
+            
+           window.location.href = `/listing/${encodeURIComponent(listingtitle)}`;
+
+        
+        })
+       
+    });
+</script>
+<%- include('../partials/footer') %>

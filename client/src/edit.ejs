@@ -1,0 +1,132 @@
+<%-include('../partials/header')%>
+
+
+<div class="form-page">
+
+    <form class="listing-form">
+
+        <h1>Update a New Listing</h1>
+        
+
+        <div class="form-group">
+            <label for="title">Listing Title</label>
+            <input
+                type="text"
+                id="title"
+                name="title"
+                value="<%= data.title %>"
+                placeholder="e.g. Cozy Beach House"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="url">Image URL</label>
+            <input
+                type="url"
+                id="url"
+                name="url"
+                value="<%= data.image[0].url %>"
+                placeholder="https://example.com/image.jpg"
+                required
+            >
+        </div>
+
+        <div class="form-row">
+
+            <div class="form-group">
+                <label for="location">Location</label>
+                <input
+                    type="text"
+                    id="location"
+                    name="location"
+                    value="<%= data.location %>"
+                    placeholder="e.g. Goa"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="country">Country</label>
+                <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    value="<%= data.country %>"
+                    placeholder="e.g. India"
+                    required
+                >
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="price">Price per night</label>
+
+            <div class="price-input">
+                <span>₹</span>
+                <input
+                    type="number"
+                    id="price"
+                    name="price"
+                    value="<%= data.price %>"
+                    placeholder="2000"
+                    min="0"
+                    required
+                >
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="description">Description</label>
+            <textarea
+                id="description"
+                name="description"
+                value="<%= data.description %>"
+                placeholder="Describe your place..."
+                rows="5"
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="add-listing-btn">
+            Update Listing
+        </button>
+
+    </form>
+
+</div>
+<script>
+    const button_sub=document.querySelector('button[type="submit"]');
+    const title_old = "<%= data.title %>";
+    button_sub.addEventListener('click',async (e)=>{
+        e.preventDefault();
+        const title=document.querySelector('input[name="title"]').value;
+        const url=document.querySelector('input[name="url"]').value;
+        const location=document.querySelector('input[name="location"]').value;
+        const country=document.querySelector('input[name="country"]').value;
+        const price=document.querySelector('input[name="price"]').value;
+        const description=document.querySelector('textarea[name="description"]').value;
+        const response=await fetch(`/editting/${encodeURIComponent(title_old)}`,{
+            method:'PUT',
+            headers:{
+                'Content-Type':'application/json'
+            },
+            body:JSON.stringify({
+                title,
+                image:[{url}],
+                location,
+                country,
+                price,
+                description
+            })
+        })
+        if(response.ok){
+            alert('Listing updated successfully');
+            window.location.href='/listings';
+        }else{
+            alert('Failed to update listing');
+        }
+    })
+</script>
+<%- include('../partials/footer') %>

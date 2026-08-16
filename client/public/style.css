@@ -1,0 +1,238 @@
+header {
+    display: flex;
+    align-items: center;
+}
+header div{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+section{
+    display: flex;
+    direction: row;
+    flex-wrap: wrap;
+    margin-left: 7rem;
+    
+}
+.listing-card{
+    display: flex;
+    flex-direction: column;
+    width: min-content;
+    margin: 1rem;
+    height: 25rem;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+.listing-info{
+    padding-left: 0.5rem;
+    font-size: 1.25rem;
+    line-height: 0.5rem;
+    font-family: Arial, sans-serif;
+}
+
+
+.card-page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.card-container {
+    width: 550px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 1.5rem 2rem 2rem;
+    font-family: Arial, sans-serif;
+}
+
+.card-info h1 {
+    font-size: 1.8rem;
+    margin: 0 0 0.5rem;
+    color: #222;
+}
+
+.location {
+    color: #666;
+    font-size: 1rem;
+    margin: 0 0 1.5rem;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.price span {
+    font-size: 0.9rem;
+    font-weight: normal;
+    color: #777;
+}
+
+.card-info hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 1.5rem 0;
+}
+
+.description {
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+button{
+    background-color: #6d96e7;
+    color: white;
+    border: none;
+    padding: 10px 20px; 
+    margin: 5px;
+    border-radius: 5px;
+    font-size: larger;
+    cursor: pointer
+}
+.delete{
+    background-color: #e76d6d;
+}
+.form-page {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+    background: #f7f7f7;
+}
+
+.listing-form {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.listing-form h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #222;
+}
+
+.form-subtitle {
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+    color: #717171;
+    font-size: 0.95rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.3rem;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1rem;
+    border: 1px solid #b0b0b0;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #222;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.price-input {
+    position: relative;
+}
+
+.price-input span {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: 600;
+    color: #444;
+}
+
+.price-input input {
+    padding-left: 2rem;
+}
+
+.add-listing-btn {
+    width: 100%;
+    border: none;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    border-radius: 10px;
+    background: #222;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-listing-btn:hover {
+    background: #000;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+
+    .listing-form {
+        padding: 1.5rem;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .listing-form h1 {
+        font-size: 1.6rem;
+    }
+}

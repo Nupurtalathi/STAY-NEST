@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div>
+            <div><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAaVBMVEX/////Wl7/WFz/VFj/Vlr/Ulb/UFT/SE3/TFD/TlL/RUr/2tr/8/P/lpj//Pz/yMn/eXz/cHP/0dL/6en/wsP/uLn/oqT/aGv/jZD/foH/q63/g4b/4eH/bG//QUb/iYz/sbP/YmX/OkA1h+yhAAAEnElEQVR4nO1a25KqOhA1CZdAEJSoICLq/v+PPCB0J0HZD6cMnDrVq2oehsyMa7pXX8NuRyAQCAQCgUAgEAgEAoFAIBAIBML/ClmrVJttzcKGfh550INXF51vTWaE3ocy4G8EUtZ6az4DzlHImUEom+2NtY9tSgNkvTGr/CHZB5LrtqyaL5x6VpctOZXdN06MdeV2nPIqMES4pa3gvp0Dm8QKuqqKIuPAZitOuUDjdLdSa7VHb3KxVXa/oKHC0/ikEPAk2m/DKXuBoSRGWxODqVi7CSlUlLibhxXYKqq34JRjdYkK87RAsadbFEFUVHC1H9/AVOK2PieNinIzZQsRyAO1OimjqIN7sAcHRqubKk/AUGHhniiGJlxbVUZRh/lRHYINH+tyMopKP2pvloKq+LqqwpZlrqgBRlWr5qpcLilqQLuNqpplRQ1AVYUrVkBdLSvqfb5FBXwaRX1v5lBVcrXGOI//pqgBKkBVrdVXYegF96UfwQoYrWSqr4rSqjgpM7O3qKrXOgF4RkUdgURRsy6Ou/A2daD9PAgBKJ+rkPpQVHuUY7fOhTxOSbwE//F0DU5n8ExQjQ8UA6sMRKFhOcL0Jc/+OWVHVNRoKJVYw19vmXgUmsIKePcfgCcMveP4YXfBHIjqrbT8AM/l6a9/8BeIsDMfP+scsRmmTQJ261z45lSYCvL+Pr+JOalg8hcDt8YLKfZXyA74SaOhsMxZu4SudfkHB7+qKuXMHArnBIFD/MQ3w/WH9NvsmVlzCnRMEGmOcoP1FMpNLJajX0ChokC8kN6HMghZHPYIZlyNfXYwNRgqfs5JvfoqHLqWMpsF4bEvbqEjMWUW1dztdq9JQ5jDNfTFPPRnqgvIPMSGBAfivh3/A/LC5uECBcjjZgjjS2KMa9BN9MTCEmO3ouG/4JGvrHD6Mjph4gquj0lwUH8G1PgrnvaNOco8sfLOBasJdjSWqxSkCV8JVIPMg5s1LpRW3zKRsgvwA+PVj9RPEGiJU/Zfs2sQHtgNMJYAT20VjpipM1c9Y5fUbJAHr4Z+th1gktDNhHpmqtTtCWA9M3UVvwYE/7wTaZyOKqhcRZdTouChD064yp/X/Ny+AGHh0z1VEqTm42YkWyK1O6cWqWQW+khKeLmuWXLfLr+a7lPOkyQURz/u27HvQu/RoqrsbD4Cdh2ehG5SwvyDG0ygvJr5FneNnlLCaak7qq3rUTHbSO2Bb+wneWqMsthuRFTlpAQe2/n+gq1q6GfRkWMdY7IGD+aXYDZj8WQPh5mxobh5uitVpqCIri5b3Zb7LpqVvkE+70NdXjpTrKW3W+WD5ahIsheTH+PxREuy6pWYy1yf80zGbLNw7hrJ+c49dDuHH6NI2RL6YTRYPPQUehO+vxwx+Ccqd8dk4dD3jviZfgp7mAuGpJk95NfD2PsytmCf4hbJlLga8dEcs5Cvscq7Js67SSxM7pjF9WF2KBLPKxeAqkUshvDqv4RMHqV7GOJhIOVtvbde9PnKhxfeOD+cP154Gw9Ff3hs1n4bTiulFrOPVqX6r7yeRyAQCAQCgUAgEAgEAoFAIBAIBMK/xj+AOTGC/wLHPgAAAABJRU5ErkJggg==" alt="AIRBNB Logo" height="70rem"></div>
+            <h1>STAY-NEST</h1>
+        </div>
+        <div style="display: inline-flex; gap: 2rem; margin-left: 20%;font-size: 1.2rem; font-weight: 600;font-family: courier;">
+            <div class="home">Home</div>
+            <div class="all-listings">All listings</div>
+            <div class="airbnb-your-house">Airbnd your house</div>
+        </div>
+    </header>
+<script>
+    const home=document.querySelector('.home');
+    const allListings=document.querySelector('.all-listings');
+    const airbnbYourHouse=document.querySelector('.airbnb-your-house');
+    home.addEventListener('click',()=>{
+        window.location.href='/';
+    })
+    allListings.addEventListener('click',()=>{
+        window.location.href='/listings';
+    })
+    airbnbYourHouse.addEventListener('click',()=>{
+        window.location.href='/host';
+    })
+</script>
